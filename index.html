@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Crypto Trader</title>
+    <!-- <link rel="stylesheet" href="/static/style.css"> -->
+     <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 60px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    width: 350px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.signal {
+    font-size: 26px;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.BUY {
+    background: green;
+}
+
+.SELL {
+    background: red;
+}
+
+.HOLD {
+    background: orange;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+     </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>AI-CryptoTrader Dashboard</h1>
+
+    <div class="card">
+        <h2>Bitcoin (BTC)</h2>
+
+        <p><strong>Current Price:</strong> ${{ price }}</p>
+        <p><strong>RSI:</strong> {{ rsi }}</p>
+        <p><strong>MACD:</strong> {{ macd }}</p>
+
+        <h3 class="signal {{ signal }}">{{ signal }}</h3>
+    </div>
+
+    <p class="footer">
+        AI-Based Cryptocurrency Trading System using Ensemble Learning
+    </p>
+</div>
+
+<h2>Crypto Analysis</h2>
+
+<div>
+    {{ bar_graph | safe }}
+</div>
+
+<br><br>
+
+<div>
+    {{ pie_chart | safe }}
+</div>
+</body>
+</html>
